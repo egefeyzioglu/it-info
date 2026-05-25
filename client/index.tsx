@@ -26,6 +26,8 @@ type IpDetails = {
 
 const initialized = new WeakSet<Element>();
 
+document.title = "IT Info";
+
 function valueOrUnknown(value: unknown): string {
   if (value === null || value === undefined || value === "") {
     return "Unknown";
