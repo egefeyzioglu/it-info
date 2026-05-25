@@ -1,7 +1,7 @@
-# it-info
+# IT Info
 
 Run this Lakebed capsule:
 
 ```sh
-pnpm lakebed dev it-info
+npx lakebed dev
 ```
